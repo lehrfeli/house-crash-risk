@@ -1,0 +1,31 @@
+County,Predicted_Impact_2024,Predicted_Impact_2025,Predicted_Impact_2026,Predicted_Impact_2027
+Alameda,Low,Medium,Medium,Medium
+Butte,Positive,Low,Low,Low
+Fresno,Positive,Low,Medium,Medium
+Humboldt,Positive,Low,Low,Low
+Kern,Positive,Low,Medium,Medium
+Lake,Positive,Low,Low,Low
+Los Angeles,Low,Medium,Medium,Medium
+Marin,Positive,Low,Medium,Medium
+Mendocino,Low,Medium,Medium,Large
+Merced,Positive,Low,Medium,Medium
+Monterey,Low,Medium,Medium,Medium
+Napa,Positive,Low,Low,Low
+Orange,Low,Medium,Medium,Medium
+Placer,Positive,Low,Low,Low
+Riverside,Positive,Low,Low,Low
+Sacramento,Positive,Low,Low,Low
+San Bernardino,Positive,Low,Low,Low
+San Diego,Low,Medium,Medium,Medium
+San Francisco,Low,Medium,Medium,Medium
+San Joaquin,Positive,Low,Low,Low
+San Luis Obispo,Low,Medium,Medium,Large
+San Mateo,Low,Medium,Medium,Medium
+Santa Barbara,Low,Medium,Medium,Large
+Santa Clara,Low,Medium,Medium,Medium
+Santa Cruz,Low,Medium,Medium,Medium
+Shasta,Positive,Low,Low,Large
+Solano,Positive,Low,Low,Low
+Sonoma,Low,Medium,Medium,Large
+Stanislaus,Positive,Low,Low,Low
+Ventura,Low,Medium,Medium,Medium

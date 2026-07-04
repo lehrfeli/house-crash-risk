@@ -65,8 +65,6 @@ Feature importance differed meaningfully across models — Random Forest weighte
 
 State-level PCA was used to check whether counties clustered meaningfully by state on key metrics. California stood out as distinct from neighboring states on several dimensions (notably violent crime rate and mortgage/rent ratio), while Arizona, Nevada, New Mexico, and Utah showed more overlap with each other.
 
-![PCA — violent crimes percent by state](figures/pca_violent_crimes_percent.png)
-
 ## Conditional projection: California, 2024–2027
 
 Using each year's best-performing model and 2023 California county data, the chain of models was applied forward to ask: if a downturn shaped like 2008 started now, what would the next four years look like, county by county?
@@ -81,6 +79,11 @@ The best model for each step (selected by accuracy on the historical data):
 | 2027 (Year 4) | SVM |
 
 Run `src/03_predict_future.py` to reproduce the predictions, then `src/04_plot_california_map.py` to render them as county maps (downloads US Census county boundaries at runtime).
+
+![Predicted impact, 2024](figures/california_impact_2024.png)
+![Predicted impact, 2025](figures/california_impact_2025.png)
+![Predicted impact, 2026](figures/california_impact_2026.png)
+![Predicted impact, 2027](figures/california_impact_2027.png)
 
 Some patterns from this projection: wealthier coastal counties (Santa Cruz, Monterey, San Luis Obispo, Santa Barbara, Los Angeles, Orange) tend to recover faster in the model's output, consistent with how those areas behaved after 2008. Inland counties like Riverside and San Bernardino show low projected impact across all four years. A handful of counties — Shasta, Mendocino, Sonoma, Kern, Ventura — are projected to worsen in later years rather than recover, which is worth treating skeptically given how few training examples informed those specific predictions.
 
